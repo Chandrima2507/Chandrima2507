@@ -1,33 +1,256 @@
-<h1 align="center">Hi 👋, I'm CHANDRIMA CHAWDHURY</h1>
-<h3 align="center">🚀 Exploring AI/ML | Building Full-Stack Solutions | Creating with Robotics | Solving Real-World Problems</h3>
+# 🚀 CHANDRIMA CHAWDHURY
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=chandrima2507&label=Profile%20views&color=0e75b6&style=flat" alt="chandrima2507" /> </p>
+<h1 align="center">Hi 👋, I'm Chandrima Chawdhury</h1>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=chandrima2507" alt="chandrima2507" /></a> </p>
+<h3 align="center">
+🤖 AI/ML Explorer &nbsp;|&nbsp; 💻 Full-Stack Developer &nbsp;|&nbsp; ⚙️ Robotics Enthusiast &nbsp;|&nbsp; 🚀 Problem Solver
+</h3>
 
-- 🔭 I’m currently working on [EMOLYRICS](https://github.com/Chandrima2507/SONG_LYRICS_EMOTION_CLASSIFICATION07)
-
-- 🌱 I’m currently learning **AIML**
-
-- 👯 I’m looking to collaborate on [EMOLYRICS](https://github.com/Chandrima2507/SONG_LYRICS_EMOTION_CLASSIFICATION07)
-
-- 💬 Ask me about **DSA, AIML**
-
-- 📫 How to reach me **chandrimachawdhury07@gmail.com**
-
-- ⚡ Fun fact **I am currently learning python**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/chandrima chawdhury" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="chandrima chawdhury" height="30" width="40" /></a>
-<a href="https://instagram.com/sona chawdhury" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="sona chawdhury" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/glowing moon" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="glowing moon" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/chandrima chawdhury" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="chandrima chawdhury" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=chandrima2507&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/chandrima2507?label=Followers&style=for-the-badge" alt="GitHub Followers" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.sketch.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sketchapp/sketchapp-icon.svg" alt="sketch" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=chandrima2507&show_icons=true&locale=en&layout=compact" alt="chandrima2507" /></p>
+## 👩‍💻 About Me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=chandrima2507&show_icons=true&locale=en" alt="chandrima2507" /></p>
+I'm a **Computer Science & Engineering student and developer** passionate about building practical solutions using **Artificial Intelligence, Machine Learning, Full-Stack Development, NLP, and Robotics**.
+
+* 🔭 Currently working on **EMOLYRICS — Song Lyrics Emotion Classification**
+* 🌱 Currently learning **AI/ML, NLP & Advanced DSA**
+* 🤖 Interested in **Artificial Intelligence, Robotics & Intelligent Systems**
+* 💻 Building projects with **Python, C++, JavaScript, Flask & modern web technologies**
+* 🧠 Practicing **Data Structures & Algorithms**
+* 🚀 Love turning ideas into working projects
+* 🤝 Open to collaboration on interesting **AI/ML, Full-Stack & Robotics projects**
+* ⚡ Fun fact: **I learn best by building real projects.**
+
+---
+
+## 🧠 What I Work With
+
+```text
+Artificial Intelligence
+Machine Learning
+Natural Language Processing
+Full-Stack Development
+Data Structures & Algorithms
+Computer Vision
+Robotics & Embedded Systems
+Database Management
+UI/UX & Prototyping
+```
+
+---
+
+# 🛠️ Tech Stack
+
+### 👨‍💻 Programming Languages
+
+<p align="left">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="45" height="45" alt="C"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="45" height="45" alt="C++"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45" alt="Python"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45" height="45" alt="Java"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript"/>
+</p>
+
+### 🌐 Web Development
+
+<p align="left">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="45" height="45" alt="HTML5"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="45" height="45" alt="CSS3"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" width="45" height="45" alt="Flask"/>
+</p>
+
+### 🤖 AI / ML / Data
+
+<p align="left">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45" alt="Python"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="45" height="45" alt="Pandas"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="45" height="45" alt="OpenCV"/>
+</p>
+
+### 🗄️ Databases
+
+<p align="left">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="45" height="45" alt="MongoDB"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="45" height="45" alt="MySQL"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="45" height="45" alt="PostgreSQL"/>
+</p>
+
+### ⚙️ Tools & Technologies
+
+<p align="left">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="45" height="45" alt="Git"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="45" height="45" alt="GitHub"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="45" height="45" alt="Linux"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/arduino/arduino-original.svg" width="45" height="45" alt="Arduino"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" width="45" height="45" alt="Figma"/>
+</p>
+
+---
+
+# 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=chandrima2507&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chandrima2507&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+</p>
+
+---
+
+# 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=chandrima2507&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+# 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chandrima2507&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+</p>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=chandrima2507&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=2&column=4" />
+</p>
+
+---
+
+# 📌 Featured Projects
+
+### 🎵 EMOLYRICS — Song Lyrics Emotion Classification
+
+> **NLP + Machine Learning + Web Development**
+
+An AI-powered platform that analyzes song lyrics and predicts their emotional characteristics.
+
+**Tech:** Python • NLP • TF-IDF • Machine Learning • Flask • HTML • CSS • JavaScript
+
+🔗 [View Project](https://github.com/Chandrima2507/SONG_LYRICS_EMOTION_CLASSIFICATION07)
+
+---
+
+### 🪖 Smart Helmet
+
+> **IoT + Embedded Systems + GPS + GSM**
+
+A smart safety system designed to detect accidents and send emergency alerts with the user's location.
+
+**Tech:** ESP32 • MPU6050 • GPS • GSM • Sensors
+
+---
+
+### 🤖 Smart Vacuum Cleaner
+
+> **Robotics + Embedded Systems**
+
+An autonomous robotic vacuum-cleaning system using sensors and motor control for navigation and obstacle detection.
+
+**Tech:** ESP32 • Ultrasonic Sensor • IR Sensor • Motor Driver • Servo
+
+---
+
+### 💪 Fitness Club Portal
+
+> **Full-Stack Web Development**
+
+A modern fitness club web portal designed for managing fitness-related information and providing an engaging user experience.
+
+**Tech:** HTML • CSS • JavaScript
+
+---
+
+# 💻 Coding & Problem Solving
+
+<p align="center">
+
+<img src="https://leetcard.jacoblin.cool/chandrima2507?theme=dark&font=Karma&ext=heatmap" />
+
+</p>
+
+---
+
+# 📦 GitHub Repository Highlights
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=chandrima2507&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" />
+
+</p>
+
+---
+
+# 🌱 Currently Exploring
+
+```text
+AI & Machine Learning        ███████████████░░░
+Natural Language Processing  █████████████░░░░░
+Data Structures & Algorithms ████████████░░░░░░
+Full-Stack Development       ████████████░░░░░░
+Computer Vision               ██████████░░░░░░░░
+Robotics & IoT                ███████████░░░░░░░
+```
+
+---
+
+# 🎯 2026 Goals
+
+* 🚀 Build impactful AI/ML projects
+* 🧠 Strengthen DSA & problem-solving skills
+* 🤖 Explore advanced NLP & Computer Vision
+* 💻 Build scalable full-stack applications
+* 🌐 Contribute to open-source projects
+* 📚 Continuously learn new technologies
+* 🏆 Maintain consistent GitHub contributions
+
+---
+
+# 🤝 Connect With Me
+
+<p align="center">
+
+<a href="https://www.linkedin.com/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:chandrimachawdhury07@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/chandrima2507">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+# 💭 Developer Quote
+
+<p align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+
+</p>
+
+---
+
+<h3 align="center">
+
+✨ **"Learning. Building. Innovating. One Project at a Time."** ✨
+
+</h3>
+
+<p align="center">
+⭐ If you find my projects interesting, consider giving them a star!
+</p>
